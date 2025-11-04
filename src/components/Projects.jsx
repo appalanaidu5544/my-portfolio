@@ -3,24 +3,24 @@ import { Github, ExternalLink } from 'lucide-react';
 
 const projects = [
   {
-    title: 'DevBoard • Project Management',
-    desc: 'Kanban-style project board with auth, drag-and-drop tasks, comments, and real-time updates.',
-    tech: ['React', 'TypeScript', 'Express', 'PostgreSQL', 'Prisma', 'Socket.io'],
-    repo: '#',
+    title: 'Jobby App',
+    desc: 'Developed a job portal application using React.js, HTML, CSS, Implemented React Router for seamless navigation and REST API integration for job listings.',
+    tech: ['React', 'JavaScript', 'CSS', 'REST APIs', 'React Router', 'React Hooks'],
+    repo: 'https://github.com/appalanaidu5544/JobbyApp',
     demo: '#',
   },
   {
-    title: 'ShopSwift • E-commerce API + UI',
-    desc: 'RESTful backend with JWT auth, payments simulation, and a responsive storefront.',
-    tech: ['Node.js', 'Express', 'MongoDB', 'Mongoose', 'React', 'Tailwind'],
-    repo: '#',
+    title: 'App Store',
+    desc: 'Designed and developed a React-based web application to display and manage apps, Implemented dynamic rendering methods and applied CSS media properties for responsiveness.',
+    tech: ['React', 'Tailwind-CSS', 'React Router', 'State management'],
+    repo: 'https://github.com/appalanaidu5544/AppStore',
     demo: '#',
   },
   {
-    title: 'Insightly • Analytics Dashboard',
-    desc: 'Charts, filters, and role-based access for business metrics with a clean UI.',
-    tech: ['React', 'Vite', 'Recharts', 'Auth', 'PostgreSQL'],
-    repo: '#',
+    title: 'Twitter Clone',
+    desc: 'Built a Twitter-like backend system using Node.js, Express.js, and SQL, supporting real-time tweet interactions, Designed secure user authentication and authorization using JWT tokens, Created RESTful APIs to manage user profiles, posts, and likes efficiently.',
+    tech: ['Node.js', 'Express.js', 'SQL', 'REST API', 'JWT'],
+    repo: 'https://github.com/appalanaidu5544/Twitter-Node.JS',
     demo: '#',
   },
 ];

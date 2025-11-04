@@ -14,11 +14,11 @@ export default function About() {
           <ul className="mt-6 space-y-3 text-slate-300/90">
             <li className="flex items-start gap-3">
               <Code2 className="h-5 w-5 mt-0.5 text-indigo-400" />
-              <span>Stack: React, TypeScript, Node.js, Express, PostgreSQL/MongoDB, Prisma, Tailwind CSS</span>
+              <span>Stack: React, Node.js, Express, JavaScript, Python, SQL/MongoDB, HTML, CSS</span>
             </li>
             <li className="flex items-start gap-3">
               <GraduationCap className="h-5 w-5 mt-0.5 text-indigo-400" />
-              <span>B.Tech in Computer Science (2024). Consistent academic performance and project-based learning.</span>
+              <span>Masters of Computer Application (2025). Consistent academic performance and project-based learning.</span>
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="h-5 w-5 mt-0.5 text-indigo-400" />
@@ -30,15 +30,15 @@ export default function About() {
           <h3 className="text-lg font-semibold">Core Skills</h3>
           <div className="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm">
             {[
-              'JavaScript/TypeScript',
-              'React + Vite',
+              'React',
+              'JavaScript',
+              'Python',
+              'Node.js',
               'Express APIs',
-              'Auth (JWT/OAuth)',
-              'SQL & Prisma',
+              'SQL',
               'MongoDB & Mongoose',
               'Tailwind CSS',
-              'Testing (Jest)',
-              'Docker Basics',
+              'Java Basics',
             ].map((skill) => (
               <span key={skill} className="rounded-md border border-white/10 bg-white/5 px-3 py-2 text-center">{skill}</span>
             ))}

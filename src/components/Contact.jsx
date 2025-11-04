@@ -11,13 +11,13 @@ export default function Contact() {
             Want to collaborate or have an opportunity? I'm available for full-time roles and internships. Reach out and I’ll get back soon.
           </p>
           <div className="mt-6 flex items-center gap-3">
-            <a aria-label="Email" href="mailto:hello@meet.dev" className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-indigo-500 hover:bg-indigo-400 text-slate-950 font-medium">
+            <a aria-label="Email" href="appalanaidu55440@gmail.com" className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-indigo-500 hover:bg-indigo-400 text-slate-950 font-medium">
               <Mail className="h-4 w-4" /> Email Me
             </a>
-            <a aria-label="GitHub" href="https://github.com/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-white/10 bg-white/5 hover:bg-white/10">
+            <a aria-label="GitHub" href="https://github.com/appalanaidu5544" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-white/10 bg-white/5 hover:bg-white/10">
               <Github className="h-4 w-4" /> GitHub
             </a>
-            <a aria-label="LinkedIn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-white/10 bg-white/5 hover:bg-white/10">
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/in/appalanaidu-routhu-400654257" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-white/10 bg-white/5 hover:bg-white/10">
               <Linkedin className="h-4 w-4" /> LinkedIn
             </a>
           </div>

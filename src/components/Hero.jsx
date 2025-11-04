@@ -22,7 +22,7 @@ export default function Hero() {
             Open to full-time roles and internships
           </div>
           <h1 className="mt-4 text-4xl md:text-6xl font-semibold tracking-tight leading-tight">
-            Hi, I'm Meet — a fresher Full Stack Developer crafting modern, interactive web apps.
+            Hi, I'm Appalanaidu Routhu a fresher Full Stack Developer crafting modern, interactive web apps.
           </h1>
           <p className="mt-4 text-slate-300 text-base md:text-lg">
             I enjoy building end-to-end solutions with clean code, robust APIs, and delightful UI. I learn fast, ship often, and love collaborating.
@@ -36,10 +36,10 @@ export default function Hero() {
             <TechPill>Node.js</TechPill>
             <TechPill>Express</TechPill>
             <TechPill>MongoDB</TechPill>
-            <TechPill>TypeScript</TechPill>
-            <TechPill>PostgreSQL</TechPill>
-            <TechPill>Tailwind</TechPill>
-            <TechPill>Docker</TechPill>
+            <TechPill>JavaScript</TechPill>
+            <TechPill>SQL</TechPill>
+            <TechPill>Python</TechPill>
+            <TechPill>Java(Basics)</TechPill>
           </div>
         </motion.div>
       </div>
